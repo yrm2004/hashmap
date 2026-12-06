@@ -30,18 +30,17 @@ hashmap/
     └── hashmap源码.md     # 核心源码解析文档（包含详细图解与代码注释）
 ```
 ## 🚀 开始阅读 (Getting Started)
+
 建议按照以下顺序阅读源码解析文档：
 
-点击进入 👉 src/hashmap源码.md
-
-建议配合 JDK 1.8 的源码同步阅读。
-
-遇到图解部分，可自行在纸上推导一遍数据结构的变化过程。
+1. 点击进入 👉 [`src/hashmap源码.md`](./src/hashmap源码.md)
+2. 建议配合 JDK 1.8 的源码同步阅读。
+3. 遇到图解部分，可自行在纸上推导一遍数据结构的变化过程。
 
 ## 🤝 参与贡献 (Contributing)
+
 欢迎任何形式的交流与补充！如果你发现文档中有错误，或者有更好的见解，非常欢迎提交 PR (Pull Request) 或 Issue。
 
 ## 📄 开源协议 (License)
-本项目采用 Apache-2.0 License 开源协议。
 
-
+本项目采用 [Apache-2.0 License](LICENSE) 开源协议。
